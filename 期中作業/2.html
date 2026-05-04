@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<script src="scripts.js" defer></script>
+</head>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="flex items-center justify-between px-6 h-16 w-full fixed top-0 z-50 bg-white/70 dark:bg-slate-900/70 backdrop-blur-md border-b border-blue-900/10 dark:border-white/10 shadow-sm">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Official logo of Chaoyang University of Technology with traditional academic shield and modern typography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhDOlmYjkXh3zY4gRZ0l-8TfeW3V74rlz_0fJh8dpQQMnV2HJuTNy7UI8T4dIzURFvJJaQnMmY3U35zzyBw_HlUipTENCIhrZ-aPToXTaYr94Oh4cFCm12FiRrX1Wz0QDXqkhHx1njCn4ueKKJl4771NQWA-L3jiHOgdlovOMxvrIo0LZ8Q6Wc9WmWDNP_xX_9Rdv27CuelLYryK9FoYON7zRmFHshNBOrzsmjBri961uUzu1-tCug08KApUUVTt1ImqBtae1esuM"/>
+</div>
+<span class="text-lg font-black text-blue-900 dark:text-amber-400 font-['Epilogue'] uppercase tracking-wider">CYUT Explorer</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-amber-50 transition-all">
+<span class="material-symbols-outlined text-blue-900">notifications</span>
+</button>
+</div>
+</header>
+<main class="pt-16 pb-0">
+<!-- Hero Section -->
+<section class="relative h-[530px] md:h-[663px] w-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Modern architectural exterior of Chaoyang University Second Dormitory at sunset with warm glowing windows and lush campus greenery" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-HBXyg8oSBF_Xip2nMi66WCfZiRit-7xb0TIBMb6JMkwQQqX7VqRb7w5adfSzq8k9uGpcFsQTbLEpvCE_67RGOwrY8FUqY5mefgkoExf4gTqjQYyJjZXy4VR-dBsRbFlgdCenWLhue2Y8TGFH2Lxgi0KhXHfQxQaCun4IPGIHK-R-rKGQcTlkMTvlbJA-cf3o8HXy00ECt8euVXw--jLfOWvN_v2xieM7D68lgIG4_h6EwoS7LlGZCNW5krVdjN4dFeugYKs0OIo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent flex flex-col justify-end p-gutter md:p-margin-desktop">
+<div class="max-w-container-max mx-auto w-full">
+<span class="bg-primary-container text-on-primary-container px-4 py-1 rounded-full font-label-caps text-label-caps mb-4 inline-block">PREMIUM HOUSING</span>
+<h1 class="font-h1 text-h1 text-white mb-2">第二宿舍：菁英生活圈</h1>
+<p class="text-white/90 font-body-lg max-w-2xl">體驗頂級校園居住品質，結合現代美學與全方位機能的學術成長空間。</p>
+</div>
+</div>
+</section>
+<!-- Perks Section -->
+<section class="py-12 px-gutter max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-white p-6 rounded-xl border border-outline-variant/30 shadow-sm flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">language</span>
+<div>
+<h4 class="font-h3 text-base mb-1">極速光纖網路</h4>
+<p class="text-sm opacity-80">全棟覆蓋高頻寬 Wi-Fi 6，滿足學術研究與雲端娛樂需求。</p>
+</div>
+</div>
+<div class="bg-white p-6 rounded-xl border border-outline-variant/30 shadow-sm flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">verified_user</span>
+<div>
+<h4 class="font-h3 text-base mb-1">24/7 全天候安管</h4>
+<p class="text-sm opacity-80">多重門禁感應系統與專責舍監，確保您的居住安全無虞。</p>
+</div>
+</div>
+<div class="bg-white p-6 rounded-xl border border-outline-variant/30 shadow-sm flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">chair</span>
+<div>
+<h4 class="font-h3 text-base mb-1">人體工學家具</h4>
+<p class="text-sm opacity-80">嚴選護脊工作椅與多功能系統收納櫃，提升學習效率。</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Facility: Gym -->
+<section class="section-gap px-gutter max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-8 gap-4">
+<div>
+<span class="text-primary font-label-caps text-label-caps tracking-widest">FACILITIES 01</span>
+<h2 class="font-h2 text-h2 mt-2">活力健身中心</h2>
+</div>
+<p class="text-on-surface-variant font-body-md max-w-md">配置專業級重訓器材與有氧設備，讓您在課餘時間也能維持完美體態。</p>
+</div>
+<div class="flex overflow-x-auto hide-scrollbar gap-6 snap-x">
+<div class="min-w-[300px] md:min-w-[450px] snap-start group">
+<div class="relative aspect-video rounded-2xl overflow-hidden mb-4 shadow-md bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Modern university dormitory gym with professional cardio equipment, free weights, and floor-to-ceiling windows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQZJnp05Yw1aR7oYYSSc0_n_BzYToyCJBvq1L3f-S5qMjc2FvtD0uuCmZPs9hbOjEWs_DRZ29JJadUVEQd30hQezEa2leHCxKd2RbnYi1fcLXVButlwHG05zS-oyyt5_8U8R1OWl9_8j0Ojt_0xYwoArk_ZJazMQBpPMscUZMNYyCRMIzK2oAZp4OrfuVyxlu0q7c1SNOdFsokRXcfEkhQXnJbnrioJjcpHyow_SFNUspzzXZnYDuA3hcVte3wcGjdE9Tbg95qxPU"/>
+<div class="absolute inset-0 bg-black/10"></div>
+</div>
+<span class="font-label-caps text-on-surface-variant">CARDIO ZONE</span>
+</div>
+<div class="min-w-[300px] md:min-w-[450px] snap-start group">
+<div class="relative aspect-video rounded-2xl overflow-hidden mb-4 shadow-md bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Spacious strength training area with professional squat racks, dumbbells, and industrial style interior design" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdWy03FN5V7zmoRKzPkasa9ns7bBGA_W1P1fAoLEoZi4VTVypI4zE-BpXT4DadMeLO-mK6dJDGMQePjG4T3cJukfCHB8TUL2Xw2b-YVm-NGY3C3A6r1VZhpbgCmw2HQtgFJ2yIk8uzwiAd555j2YE55NyJc8f81nW-6QMPjvGXXtYQ_k9UAaalgvy24_6U66U4OntT_o041UaYGiSwDBi9zAfBifuZ6YuJPjoO8skPt0Z_5PfduT6gOdkfMaBJCutSt9wRnzLRJ3c"/>
+<div class="absolute inset-0 bg-black/10"></div>
+</div>
+<span class="font-label-caps text-on-surface-variant">STRENGTH AREA</span>
+</div>
+<div class="min-w-[300px] md:min-w-[450px] snap-start group">
+<div class="relative aspect-video rounded-2xl overflow-hidden mb-4 shadow-md bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Yoga and stretching studio with soft ambient lighting, wall mirrors, and premium yoga mats" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiPjGsg4v7aroJM9wzDqwY4bPwbZa5CQ-Rvvdq0Tye-TsEjEz-zLP_vUgseqzMXWZtlh-yb1AG2M9GqpCQAtDQqiYW03bNS4AgxNGyyvOza1aZPLr-d14k4NNCWpSWuwAFqMj8Fj_Aolu33SA1ZQsFe8GjjOxP7J_waaVRBqyM-yroFdYLkLYTMAG7N6EbKsydX34Qv0bxHRT95_cZyC6Qj0g7au0UxJQzeiChVEvOLXGeljfAcfQZD0TQZTZANc4g_W_eGkVb4N0"/>
+<div class="absolute inset-0 bg-black/10"></div>
+</div>
+<span class="font-label-caps text-on-surface-variant">YOGA STUDIO</span>
+</div>
+</div>
+</section>
+<!-- Facility: Reading Room & Lounge (Bento Grid) -->
+<section class="section-gap px-gutter max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[600px]">
+<div class="md:col-span-8 relative rounded-3xl overflow-hidden group shadow-lg">
+<img class="w-full h-full object-cover" data-alt="Quiet reading room with individual study carrels, warm wood textures, and professional library lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvJ0azXsf9zKjRgZuzeCNgTHBOiuRW7dRF4AjieyNWAATA_zmHW-wy2vVdkf0F5OJdJaR6XOLpOPW0szjdebQPSNn9rh6cevmWmczjHCrNCnjVwWytnaZVcoCe15aLsfwWfpWdFlaoF1RX-hmlufwInaBiy1uy0IMyy48ICTPqXP-kLWECUekYG2Px-du489zCaU352IavM9czKAtZzkRih5nlRuwifAB-CtKi6pQMlegis6iQ4VavxK-YFPj7fxWtHS1kaaKiu4A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-8">
+<h3 class="font-h2 text-white mb-2">寂靜閱覽室</h3>
+<p class="text-white/80 font-body-md">全區禁聲，營造最專注的個人學習環境。</p>
+</div>
+</div>
+<div class="md:col-span-4 grid grid-rows-2 gap-6">
+<div class="relative rounded-3xl overflow-hidden group shadow-md">
+<img class="w-full h-full object-cover" data-alt="Social lounge area with plush sofas, modern coffee tables, and a communal kitchenette for students" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsxtJ5dndAId0yjpbLPNIrsR2hRzIszosSbgxuN8jY7TMLRM0jMgObztRh5mfU11EeSfgSWHgXwdAu6jcDFPlNE8EhjPmYsW25o_rIVyNjmf1thISeWFMoTU_YrdJ-E9Nn505Bd4rzzKmFDaAjLJkkYC9-_FLe-xOM2QdHI7ftxXXi1tdyUqptJooyj9jEjDdOF647PEkuf6Cqiw1Ml-bcbnQgP4h0hms3QbF6SgtvoLJhLuUbid09qtmFzh-TQVy3TMYfN-ecdjA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6">
+<h4 class="font-h3 text-white text-lg">交誼空間</h4>
+</div>
+</div>
+<div class="relative rounded-3xl overflow-hidden group shadow-md border-2 border-primary-container bg-surface-container-low flex flex-col justify-center items-center text-center p-6">
+<span class="material-symbols-outlined text-primary text-5xl mb-4">coffee</span>
+<h4 class="font-h3 text-on-surface mb-2">咖啡角落</h4>
+<p class="text-sm opacity-70">提供精品咖啡與休憩茶座</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Facility: Room Types -->
+<section class="section-gap px-gutter max-w-container-max mx-auto">
+<div class="mb-8">
+<span class="text-primary font-label-caps text-label-caps tracking-widest">LOCATION</span>
+<h2 class="font-h2 text-h2 mt-2">地理位置</h2>
+</div>
+<div class="relative rounded-3xl overflow-hidden shadow-lg border border-outline-variant/20 h-[400px] md:h-[500px] w-full bg-surface-container"><iframe allowfullscreen="" height="100%" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3642.9356260784557!2d120.71218297534577!3d24.068571378454646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346924aa5ff8ce27%3A0x7c8496caccaa905!2z5pyd6Zm956eR5oqA5aSn5a24!5e0!3m2!1szh-TW!2stw!4v1776840583644!5m2!1szh-TW!2stw" style="border:0;" width="100%"></iframe>
+<a class="absolute top-4 left-4 bg-white/90 backdrop-blur px-4 py-2 rounded-lg shadow-md flex items-center gap-2 text-sm font-bold text-primary hover:bg-white transition-colors" href="https://www.google.com/maps/dir/?api=1&amp;destination=朝陽科技大學" target="_blank">
+<span class="material-symbols-outlined text-sm">open_in_new</span>
+    在 Google 地圖中開啟
+</a></div>
+</section><section class="section-gap px-gutter max-w-container-max mx-auto pb-16">
+<div class="text-center mb-12">
+<span class="text-primary font-label-caps text-label-caps tracking-widest">PRIVATE SPACE</span>
+<h2 class="font-h2 text-h2 mt-2">房型介紹</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Suite A -->
+<div class="bg-white rounded-3xl overflow-hidden shadow-xl border border-outline-variant/20 hover:border-primary-container transition-colors">
+<div class="h-64 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Luxury double suite interior with twin beds, built-in desks, and large window overlooking campus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJ0Pa9X7v-UdO9gzkPKO4D8FxhS-tcFWew0B24TqDsn69ubzdBK54sKVwJyL2ADKlBdyQ0LuREophqrutKRx3-fpDVRdlQbxZFQYsrzl9em451j4BoqGzAvKSwmUVZSggf5ir1i6PXVuSpN-r80Vt31os-LbYxjHOTIdM_z6cL_j8YaQC-O069HRuxDVL483ZojYDEvdAu4kBNUrHLzGoSh3lI0ebskpcy7pMZkohLXyOGoiIQm_3_U57Rvcm-gQ_F1vrIxHrSwms"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-center mb-4">
+<h4 class="font-h3 text-primary">菁英雙人套房</h4>
+<span class="text-on-surface-variant font-bold">NT$ 18,000 / 學期</span>
+</div>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+                                獨立衛浴設備
+                            </li>
+<li class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+                                景觀陽台
+                            </li>
+<li class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+                                智慧變頻空調
+                            </li>
+</ul>
+<button class="w-full py-4 bg-primary-container text-on-primary-container font-button rounded-xl hover:shadow-lg transition-shadow">
+                            查看詳情
+                        </button>
+</div>
+</div>
+<!-- Suite B -->
+<div class="bg-white rounded-3xl overflow-hidden shadow-xl border border-outline-variant/20 hover:border-primary-container transition-colors">
+<div class="h-64 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Comfortable four-person student room with bunk beds, storage solutions, and ergonomic study area" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC43bCzqQeUERV_RiK81UO-EGpBGFjR55hztKsntCyzmtDatUdyASluZHP95TL2jzWyEQ6vXRVDEFgak6gkfI_17DOe18Bm7t66hogfn6RkpWw7Ti-dj8V17h4zvXYzcyZRj_eZoSA_44WsHBAYWOXZQ3mpcpbkI1RUFQiROUn6YFyzWuKc73T7ghiLRXiMmQezmGO5q2K9m7qGUsVfdrt0yPKG8-VKN1QBF5rskw1c0p3tjtCfCuP5AQEfmau-5iX9nQhKhTiRs6A"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-center mb-4">
+<h4 class="font-h3 text-primary">舒適四人雅房</h4>
+<span class="text-on-surface-variant font-bold">NT$ 12,000 / 學期</span>
+</div>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+                                共用乾濕分離衛浴
+                            </li>
+<li class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+                                個人大型收納櫃
+                            </li>
+<li class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+                                系統式讀書桌
+                            </li>
+</ul>
+<button class="w-full py-4 border-2 border-primary text-primary font-button rounded-xl hover:bg-primary/5 transition-colors">
+                            查看詳情
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Section -->
+<footer class="bg-blue-900 text-white pt-12 pb-32 px-gutter">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="space-y-6">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-amber-400 flex items-center justify-center overflow-hidden p-1">
+<img alt="CYUT Logo" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhDOlmYjkXh3zY4gRZ0l-8TfeW3V74rlz_0fJh8dpQQMnV2HJuTNy7UI8T4dIzURFvJJaQnMmY3U35zzyBw_HlUipTENCIhrZ-aPToXTaYr94Oh4cFCm12FiRrX1Wz0QDXqkhHx1njCn4ueKKJl4771NQWA-L3jiHOgdlovOMxvrIo0LZ8Q6Wc9WmWDNP_xX_9Rdv27CuelLYryK9FoYON7zRmFHshNBOrzsmjBri961uUzu1-tCug08KApUUVTt1ImqBtae1esuM"/>
+</div>
+<span class="text-xl font-black text-amber-400 font-['Epilogue'] uppercase tracking-wider">CYUT Explorer</span>
+</div>
+<p class="text-white/70 max-w-md font-body-md">
+                致力於為朝陽學子提供最優質的校園生活體驗，連結現代設施與學術氣息，打造舒適、安全的第二個家。
+            </p>
+</div>
+<div class="space-y-6">
+<h4 class="font-h3 text-amber-400">聯絡我們</h4>
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-amber-400 shrink-0">location_on</span>
+<span class="text-white/90">413310 台中市霧峰區吉峰東路168號</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-amber-400 shrink-0">call</span>
+<a class="text-white/90 hover:text-amber-400 transition-colors" href="tel:+886423323000">+886-4-23323000</a>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-amber-400 shrink-0">mail</span>
+<a class="text-white/90 hover:text-amber-400 transition-colors" href="mailto:culinary-tour@cyut.edu.tw">culinary-tour@cyut.edu.tw</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="max-w-container-max mx-auto mt-12 pt-8 border-t border-white/10 text-center">
+<p class="text-white/50 text-xs">© 2024 Chaoyang University of Technology Explorer. All Rights Reserved.</p>
+</div>
+</footer>
+<!-- FAB: Book a Tour -->
+<a class="fixed right-6 bottom-24 z-50 bg-primary-container text-on-primary-container shadow-2xl px-6 py-4 rounded-full flex items-center gap-3 font-button hover:scale-105 transition-transform active:scale-95" href="https://maps.app.goo.gl/tH7zPZ2zPZ2zPZ2z7" target="_blank">
+<span class="material-symbols-outlined">calendar_month</span>
+<span>預約參觀</span>
+</a>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-safe h-20 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl border-t border-white/20 dark:border-slate-800 shadow-[0_-4px_20px_rgba(26,50,99,0.05)] rounded-t-2xl">
+<a class="flex flex-col items-center justify-center text-blue-900/50 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-300 transition-transform scale-95 active:scale-90" href="index.html">
+<span class="material-symbols-outlined" data-icon="smart_toy">smart_toy</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1">導覽</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-900/50 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-300 transition-transform scale-95 active:scale-90" href="8.html">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1">探索</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-900/50 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-300 transition-transform scale-95 active:scale-90" href="3.html">
+<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1">美食</span>
+</a>
+<!-- Active Tab: Dorm -->
+<a class="flex flex-col items-center justify-center text-amber-500 dark:text-amber-400 bg-amber-50/50 dark:bg-amber-900/20 rounded-xl px-3 py-1 transition-transform scale-95 active:scale-90" href="2.html">
+<span class="material-symbols-outlined text-amber-500" data-icon="hotel" style="font-variation-settings: 'FILL' 1;">hotel</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1 text-amber-500">宿舍</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-900/50 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-300 transition-transform scale-95 active:scale-90" href="6.html">
+<span class="material-symbols-outlined" data-icon="photo_library">photo_library</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1">相簿</span>
+</a>
+</nav>
+</body></html>

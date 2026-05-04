@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<script src="scripts.js" defer></script>
+</head>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopAppBar -->
+<header class="flex items-center justify-between px-6 h-16 w-full fixed top-0 z-50 bg-white/70 dark:bg-slate-900/70 backdrop-blur-md border-b border-blue-900/10 dark:border-white/10 shadow-sm transition-all duration-300 ease-in-out">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Official crest of Chaoyang University of Technology with elegant academic gold and navy blue accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSYVyqhaWIuifSeHAsJpQKl7xd-q_0a8r0umgXPSz0MLRm-ehwQNz5-K03GqJJyeZSrPuwoaM5lvdMzOUXqjFamGmL1mOUtYPEC13ffh33gRFKxuEOm2k-rOAB3VouiAzu2zRQMi8Htathxfx7qYufarZwH26SQ61Rytz9LomNaAHxAQNRK7VyKOVHvs70g5rLSXLYRZIi5paK_qbr1I-4oJ4WLtCKFAPjKFxGZD9sKFrb2VXGEvlAlxU8q9YcUPEBn626G6zm3F8"/>
+</div>
+<h1 class="font-['Epilogue'] uppercase tracking-wider font-semibold text-lg font-black text-blue-900 dark:text-amber-400">CYUT Explorer</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-amber-50 dark:hover:bg-amber-900/20 transition-all">
+<span class="material-symbols-outlined text-blue-900/60 dark:text-white/60" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="pt-24 pb-12 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Hero Section -->
+<section class="mb-section-gap">
+<div class="max-w-2xl">
+<h2 class="font-h1 text-h1 text-on-surface mb-4">朝陽校園藝廊</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">探索台中的絕美學府，感受每一個角落的靜謐與詩意。</p>
+</div>
+</section>
+<!-- Seasonal Filter -->
+<nav class="flex flex-wrap gap-3 mb-12">
+<button class="px-6 py-2 rounded-full border border-primary bg-primary text-on-primary font-button text-button shadow-sm">
+                全部
+            </button>
+<button class="px-6 py-2 rounded-full border border-outline bg-transparent text-on-surface-variant font-button text-button hover:bg-surface-container-highest transition-colors">
+                春：櫻紅
+            </button>
+<button class="px-6 py-2 rounded-full border border-outline bg-transparent text-on-surface-variant font-button text-button hover:bg-surface-container-highest transition-colors">
+                夏：翠綠
+            </button>
+<button class="px-6 py-2 rounded-full border border-outline bg-transparent text-on-surface-variant font-button text-button hover:bg-surface-container-highest transition-colors">
+                秋：楓舞
+            </button>
+<button class="px-6 py-2 rounded-full border border-outline bg-transparent text-on-surface-variant font-button text-button hover:bg-surface-container-highest transition-colors">
+                冬：暮影
+            </button>
+</nav>
+<!-- Map Section -->
+<section class="mb-12 rounded-xl overflow-hidden border border-white/20 shadow-sm">
+<h2 class="font-h3 text-h3 text-on-surface mb-4 px-2">
+<div class="flex items-center justify-between w-full">
+<span>校園位置</span>
+<a class="flex items-center gap-1 text-sm text-primary hover:underline font-button" href="https://maps.app.goo.gl/tH7zPZ2zPZ2zPZ2z7" target="_blank">
+<span class="material-symbols-outlined text-sm">open_in_new</span>在 Google 地圖中開啟
+                    </a>
+</div>
+</h2>
+<div class="w-full aspect-video md:aspect-[21/9]">
+<iframe allowfullscreen="" height="400" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3642.9356260784557!2d120.71218297534577!3d24.068571378454646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346924aa5ff8ce27%3A0x7c8496caccaa905!2z5pyd6Zm956eR5oqA5aSn5a24!5e0!3m2!1szh-TW!2stw!4v1776840583644!5m2!1szh-TW!2stw" style="border:0;" width="100%"></iframe>
+</div>
+</section>
+<!-- Gallery Grid -->
+<div class="masonry-grid">
+<!-- Item 1 -->
+<article class="masonry-item group relative bg-white/40 backdrop-blur-sm rounded-xl overflow-hidden border border-white/20 shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Lush Red-leaf Path at autumn sunset with golden sunlight filtering through maple leaves and a serene stone walkway" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBD4CfYSYyTMYVai5T99BLND1GKH2do-wMNGa_PRAl-f-yKQdTo3ydYU06xuZk5TlIgn2B8UG8A6wK3iiLOMGKORAqSedCyfaTpxRRDaQpUR7fpsUZ9JFool65Q1sYt8y_1lzzz5Z_IEd_Bq2VwwQ62n5Xc3JNobEkCDsqs0Jh_5ZgTHZCYL9a9s4aZlSoX6Rc2xP5D_C28nO-30Ifm0wITblx-_cXSFYI8-lNz2ak2Kc1L6mYbkyS8Tt2r5QVrpIleEQ_fmF6LIhw"/>
+</div>
+<div class="p-6">
+<span class="font-label-caps text-label-caps text-primary mb-2 block">秋日．紅葉步道</span>
+<h3 class="font-h3 text-h3 text-on-surface mb-2">楓紅舞動的午後</h3>
+<p class="font-body-md text-body-md text-on-surface-variant italic">「當楓葉轉紅，那是校園最溫柔的道別。」</p>
+</div>
+</article>
+<!-- Item 2 -->
+<article class="masonry-item group relative bg-white/40 backdrop-blur-sm rounded-xl overflow-hidden border border-white/20 shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="aspect-[1/1] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern architectural design plaza with glass structures reflecting a clear blue sky and students sitting on contemporary outdoor furniture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT8793H1JeQVHapjeec3UfpyodAspA7B5mXh2eDv78bTtFR_KwLUOb7N6YRDT8rgunpLZNeMQBdyUoQwG3oAnAAhEiMgGEGMcZXVhev2uNlb2BT608PzbdoDXn9z5E_7uRAT4RMrj3J0WnmRsxsTT-KEU5GGMrCqwjs1QdZa1uqbqnsxVPdh8a5DgFuslFvKJRdXv7iQ2Vrjkc0rl1qFePuOK77ordFOxmhL7-yU-DRxkmBDcxlgKKadhdYwu8dnyUqxqwHKKrpiw"/>
+</div>
+<div class="p-6">
+<span class="font-label-caps text-label-caps text-primary mb-2 block">夏日．設計廣塲</span>
+<h3 class="font-h3 text-h3 text-on-surface mb-2">光影交織的創意</h3>
+<p class="font-body-md text-body-md text-on-surface-variant italic">「幾何的線條裡，藏著無限可能的夢想。」</p>
+</div>
+</article>
+<!-- Item 3 -->
+<article class="masonry-item group relative bg-white/40 backdrop-blur-sm rounded-xl overflow-hidden border border-white/20 shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="aspect-[3/4] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Stunning panoramic sunset view from a high campus viewpoint overlooking a city valley with vibrant orange and purple clouds" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAl0P4kRKSkn_oTg1Qn0hLjVjzjbWjXq-uRduX1aIGegUhTpBTXjzoN41CqhjsRlkHes_qI31Fd-baDx37koym4daosXHmTW1X1hJ6WFGuItzfALJd3gA9i3ItiGSkdjetlEh46xcmoA_x90hVe7sPcvR_2ZK7RJLycvuiMSEHClTOxqsSOC5y2RWI9t-Xg-bHWwWQyiS3BSU-Q48qf15k3ZhRfOj2n8jqez8eBGBvDhFz--Waf0o_6mexwyFuUjEkV0xm9h2w8ifY"/>
+</div>
+<div class="p-6">
+<span class="font-label-caps text-label-caps text-primary mb-2 block">暮色．觀景台</span>
+<h3 class="font-h3 text-h3 text-on-surface mb-2">朝陽下的萬家燈火</h3>
+<p class="font-body-md text-body-md text-on-surface-variant italic">「在這裡，我們學會俯瞰生活的廣度。」</p>
+</div>
+</article>
+<!-- Item 4 -->
+<article class="masonry-item group relative bg-white/40 backdrop-blur-sm rounded-xl overflow-hidden border border-white/20 shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="aspect-[16/9] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="University library interior with high ceilings, glass walls, and rows of books bathed in soft natural morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzjxx3_xRT9R7GxdLRHmsXg2K5wVIDdrzW8W-su0nInZwyTpxKvYBJ1b2HklEzFkGg-hlpWD6sLnk5KUFUL5q6EMmfA3sP8Lviy6E7dVh0tj8CLwo3gmQYLm7P10bFdmv8P49vZHjTudOi7VjL2sx6KxqFFUrmIxN8ob6mYfMa8dNEwpVRHCD6bgY2L7jiH6opkpEgd9OcGvBvyyTcGjE9wc75rqwztEw-MVag5Q7ITBlyDjjkESKkPDS25pOIaeES8vYc9edbPPo"/>
+</div>
+<div class="p-6">
+<span class="font-label-caps text-label-caps text-primary mb-2 block">冬日．圖書館</span>
+<h3 class="font-h3 text-h3 text-on-surface mb-2">寂靜中的智慧</h3>
+<p class="font-body-md text-body-md text-on-surface-variant italic">「書頁翻動的聲音，是冬天最暖的頻率。」</p>
+</div>
+</article>
+<!-- Item 5 -->
+<article class="masonry-item group relative bg-white/40 backdrop-blur-sm rounded-xl overflow-hidden border border-white/20 shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Campus greenery and mountains in the distance during a misty spring morning with dewy grass and budding flowers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBi4Buvr5addsHUx_VsRf7rAfFp4RKSa9fIlS2EgcGuHZr5Zunks3C_6rk2TLf2Zv-s-gkw-JvntGO1GVCMla9sc7BN7auyyKJ9mBZf1dTS1BiGB8Q9nLmOnCAbMDPGO9WKj6lD87IEpXgMvR84MJHqRHH5z9ngbVDiHxBalDJy7rO0-e7NRuq1b6lwmhg3Z2K1Yw9vjYV6WEyYK-qSX1ntlTBiuXWP8tPL23Pqi-hypDO8s7kn93Sm6IIhuqEfjHEFa8mPE7xGl1Y"/>
+</div>
+<div class="p-6">
+<span class="font-label-caps text-label-caps text-primary mb-2 block">春日．後山林徑</span>
+<h3 class="font-h3 text-h3 text-on-surface mb-2">萬物甦醒的呢喃</h3>
+<p class="font-body-md text-body-md text-on-surface-variant italic">「每一顆露珠，都折射著新生與希望。」</p>
+</div>
+</article>
+<!-- Item 6 -->
+<article class="masonry-item group relative bg-white/40 backdrop-blur-sm rounded-xl overflow-hidden border border-white/20 shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="aspect-[1/1] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Campus building with red brick walls and arched windows framed by green summer foliage and bright sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEOUpiOKRVuFei7hO-L5btj5PFZ0P_pZUCNUYXYw_yPez6hnJqSk6KSfEnloZ5r5b-DNtUHnp49BwBHbUo8Ew1PqccEWx5HBf8j_YuGpkUSoXKjf9FxljiIM__RotZiAF1tJRs-EahLf3g60Bs02Tw3lAT4o31G9GBOQEIoVnmF1eO7f2GArcfgPt6NT--gLwLh8_kFIrQFd3eksOo7RTx2gwr0ioWD3i3uBKpkMvzJOdQxAudkv19k7xmlBoOZ3h-m2eFh6aTr_I"/>
+</div>
+<div class="p-6">
+<span class="font-label-caps text-label-caps text-primary mb-2 block">日常．行政大樓</span>
+<h3 class="font-h3 text-h3 text-on-surface mb-2">紅磚牆下的歲月</h3>
+<p class="font-body-md text-body-md text-on-surface-variant italic">「守候著朝陽人，一年又一年的成長。」</p>
+</div>
+</article>
+</div>
+</main>
+<!-- Footer Section -->
+<footer class="bg-inverse-surface text-on-tertiary pt-10 pb-32 px-margin-mobile">
+<div class="max-w-container-max mx-auto border-t border-white/10 pt-8 flex flex-col gap-6">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="CYUT Logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSYVyqhaWIuifSeHAsJpQKl7xd-q_0a8r0umgXPSz0MLRm-ehwQNz5-K03GqJJyeZSrPuwoaM5lvdMzOUXqjFamGmL1mOUtYPEC13ffh33gRFKxuEOm2k-rOAB3VouiAzu2zRQMi8Htathxfx7qYufarZwH26SQ61Rytz9LomNaAHxAQNRK7VyKOVHvs70g5rLSXLYRZIi5paK_qbr1I-4oJ4WLtCKFAPjKFxGZD9sKFrb2VXGEvlAlxU8q9YcUPEBn626G6zm3F8"/>
+</div>
+<h2 class="font-['Epilogue'] uppercase tracking-widest font-bold text-amber-400">朝陽科技大學</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-4">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-amber-400 mt-0.5">location_on</span>
+<div>
+<p class="font-label-caps text-amber-400 opacity-80 uppercase mb-1">地址 Address</p>
+<p class="text-white/90">413310 台中市霧峰區吉峰東路168號</p>
+</div>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-amber-400 mt-0.5">contact_support</span>
+<div>
+<p class="font-label-caps text-amber-400 opacity-80 uppercase mb-1">聯繫資訊 Contact</p>
+<p class="text-white/90 mb-1">電話: +886-4-23323000</p>
+<p class="text-white/90">Email: <a class="hover:text-amber-300 underline underline-offset-4 decoration-amber-400/30" href="mailto:culinary-tour@cyut.edu.tw">culinary-tour@cyut.edu.tw</a></p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-white/40">
+<p>© 2024 Chaoyang University of Technology. All Rights Reserved.</p>
+<p>Designed for the Chaoyang Culinary Circuit</p>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-safe h-20 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl border-t border-white/20 dark:border-slate-800 shadow-[0_-4px_20px_rgba(26,50,99,0.05)]">
+<a class="flex flex-col items-center justify-center text-blue-900/50 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-300 transition-transform scale-95 active:scale-90" href="index.html">
+<span class="material-symbols-outlined" data-icon="smart_toy">smart_toy</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1">導覽</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-900/50 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-300 transition-transform scale-95 active:scale-90" href="8.html">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1">探索</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-900/50 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-300 transition-transform scale-95 active:scale-90" href="3.html">
+<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1">美食</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-900/50 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-300 transition-transform scale-95 active:scale-90" href="2.html">
+<span class="material-symbols-outlined" data-icon="hotel">hotel</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1">宿舍</span>
+</a>
+<a class="flex flex-col items-center justify-center text-amber-500 dark:text-amber-400 bg-amber-50/50 dark:bg-amber-900/20 rounded-xl px-3 py-1 transition-transform scale-95 active:scale-90" href="6.html">
+<span class="material-symbols-outlined" data-icon="photo_library" style="font-variation-settings: 'FILL' 1;">photo_library</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1">相簿</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,97 @@
+/* Material Symbols Configuration */
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Glassmorphism Styles */
+.glass-card, .glass-panel, .glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+/* Sidebar Navigation Layout */
+@media (min-width: 1024px) {
+    .with-sidebar {
+        padding-left: 280px;
+    }
+}
+
+/* Drawer Animation and State */
+#sidebar-overlay {
+    transition: opacity 0.3s ease;
+}
+
+#side-navigation {
+    transition: transform 0.3s ease-in-out, width 0.3s ease, padding 0.3s ease;
+}
+
+.drawer-open #side-navigation {
+    transform: translateX(0);
+}
+
+.drawer-closed #side-navigation {
+    transform: translateX(-100%);
+}
+
+.drawer-closed #sidebar-overlay {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Desktop Sidebar behavior */
+@media (min-width: 1024px) {
+    #side-navigation {
+        transform: translateX(0) !important;
+    }
+    #sidebar-overlay {
+        display: none !important;
+    }
+}
+
+/* Collapsed Sidebar State (Desktop) */
+@media (min-width: 1024px) {
+    .sidebar-collapsed #side-navigation {
+        width: 80px;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+    .sidebar-collapsed .with-sidebar {
+        padding-left: 100px;
+    }
+    .sidebar-collapsed .nav-label, 
+    .sidebar-collapsed .sidebar-header-text,
+    .sidebar-collapsed .status-card {
+        display: none;
+    }
+    .sidebar-collapsed #side-navigation .group {
+        justify-content: center;
+    }
+}
+
+/* Utilities */
+.hide-scrollbar::-webkit-scrollbar { display: none; }
+.hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+.masonry-grid {
+    columns: 1;
+    gap: 24px;
+}
+@media (min-width: 768px) {
+    .masonry-grid {
+        columns: 2;
+    }
+}
+@media (min-width: 1024px) {
+    .masonry-grid {
+        columns: 3;
+    }
+}
+.masonry-item {
+    break-inside: avoid;
+    margin-bottom: 24px;
+}
+
+body {
+    min-height: max(884px, 100dvh);
+}

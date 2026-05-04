@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<script src="scripts.js" defer></script>
+</head>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen">
+<!-- TopAppBar -->
+<header class="flex items-center justify-between px-6 h-16 w-full fixed top-0 z-50 bg-white/70 backdrop-blur-md border-b border-blue-900/10 shadow-sm">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img alt="University logo" data-alt="University crest with professional academic blue and gold colors on a crisp white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1iYsOnw8CkOF-Fs9dolVZ8zfDJpsJYRLNdXDTjstxTZ4FyW2hcm0KTdd8T2DG2aKg_E06q89GWPy8fN-L__wo-F45ruQVvks3jjByraZ-dHxfmoca8Cn-rF7BqA9eDFS5W2xS9IE9pYjuLwj1tZxuszu55-fjs5jCxSUIT_5FT_eFX5cxLmjtCK_6OP8UlPjUa-N6SX5G8ibhKt1N-rKMrJah0Y8pytZwGZYMnNgNuq90OjUClrIHtnoUexUKNt8OebsvoaG1ObM"/>
+</div>
+<h1 class="text-lg font-black text-blue-900 font-['Epilogue'] uppercase tracking-wider">CYUT Explorer</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-amber-50 transition-all duration-300">
+<span class="material-symbols-outlined text-blue-900/60" data-icon="notifications">notifications</span>
+</button>
+</div>
+</header>
+<main class="pt-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Hero Section -->
+<section class="mb-section-gap">
+<div class="relative rounded-3xl overflow-hidden h-[300px] md:h-[450px] group">
+<img class="w-full h-full object-cover" data-alt="High-end gourmet food spread with warm golden lighting, featuring vibrant dishes on a rustic wooden table, cinematic atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXL8bm_7nhqLFSmwB9q89ObFlGs7ouMi2YakCBkagVTwigJ1d0wnfyZSphaILyuBZ-_-l1AYInxYVO5g8o9aOmBDWqfVs34tBtm8C-BgFkoDPAnQMulTWyydhNNy_8BHf3qGETbfDda1ae1HgZtvmdZQiQosX7eDCUvUl-MMvkIgLglncUCgEZ_dqruc32KmVIBgysknZDF8XRtK5vo7hZ4YzfnItsUIZ9Gfg7_YkOX8MvGBoLyafGlFb7lxrhm-Bn27M_Bnwt6xU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-8 md:p-12">
+<span class="font-label-caps text-label-caps text-primary-container mb-2 uppercase">Campus Culinary Guide</span>
+<h2 class="font-h1 text-h1 text-white mb-4">朝陽美食地圖</h2>
+<p class="text-white/80 max-w-lg font-body-lg text-body-lg">探索校園內的味蕾驚喜，從傳統美味到現代創意料理，為您的學術生活增添豐富色彩。</p>
+</div>
+</div>
+</section>
+<!-- Categories -->
+<section class="mb-12 overflow-x-auto pb-4 -mx-margin-mobile px-margin-mobile md:mx-0 md:px-0">
+<div class="flex items-center gap-3 min-w-max">
+<button class="px-6 py-3 rounded-full bg-primary-container text-on-primary-container font-button text-button shadow-sm">全部</button>
+<button class="px-6 py-3 rounded-full bg-white border border-outline/20 text-on-surface-variant font-button text-button hover:bg-amber-50 transition-colors">餐廳食堂 (Cafeteria)</button>
+<button class="px-6 py-3 rounded-full bg-white border border-outline/20 text-on-surface-variant font-button text-button hover:bg-amber-50 transition-colors">風味小吃 (Snack)</button>
+<button class="px-6 py-3 rounded-full bg-white border border-outline/20 text-on-surface-variant font-button text-button hover:bg-amber-50 transition-colors">精緻飲品 (Beverage)</button>
+<button class="px-6 py-3 rounded-full bg-white border border-outline/20 text-on-surface-variant font-button text-button hover:bg-amber-50 transition-colors">甜點時光 (Dessert)</button>
+</div>
+</section>
+<!-- Bento Grid Culinary Spots -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Spot 1 -->
+<div class="glass-card rounded-3xl overflow-hidden border border-white/40 shadow-sm flex flex-col group hover:shadow-lg transition-all duration-300">
+<div class="relative h-60 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Freshly baked artisan pizza with melting mozzarella and basil on a dark stone tray, professional food photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgjrlnkRfdMA-LPRtMAuLXlBQgybe0zdbcwwtNPvxLzIkfxxuLiWnJA6dmdbRIS5Mvqd68Wj6dvjKx6-0rVRy5VUVe3BLVXV_Kp7ug_VpdobCE3TLRlDecfyNTy7hQiA3GBdtiuVcB3ujLgGiZzh6Wc8vDsU0NxUTbiJgKoboxYF1qF81OeXwJohtfawS_g4m2i7arRzsQKB5YuyDoLc1euYDdF9BfZr398XgKcHndfXJscFDNNhYFLs-q0mw_iCYgnSxmh-4LfBw"/>
+<div class="absolute top-4 right-4 px-3 py-1 bg-white/90 backdrop-blur text-blue-900 rounded-full font-label-caps text-[10px] uppercase">Cafeteria</div>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<h3 class="font-h3 text-h3 text-on-surface mb-2">第一學生餐廳</h3>
+<div class="flex items-center gap-2 text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span>
+<span class="text-sm">07:00 - 20:00 (平日)</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-2">提供多樣化的中式自助餐、麵食與快餐，是師生每日午餐的首選之地，座位寬敞明亮。</p>
+<div class="mt-auto">
+<a class="w-full flex items-center justify-center gap-2 bg-primary-container text-on-primary-container font-button text-button py-4 rounded-xl hover:shadow-md transition-all active:scale-95" href="8.html">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+                            在地圖查看 (Location on Map)
+                        </a>
+</div>
+</div>
+</div>
+<!-- Spot 2 -->
+<div class="glass-card rounded-3xl overflow-hidden border border-white/40 shadow-sm flex flex-col group hover:shadow-lg transition-all duration-300">
+<div class="relative h-60 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Elegant latte art in a ceramic cup on a marble table with soft morning sunlight casting gentle shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTEmr4Ija_EwclaO92VeTbdO7F7I0MTX81x1x7E1e_hBxU3nBbKEiRyZcEzmdYxqYTrglbD9iNsp757pAksy86TIKl-5nhYKQ7KieUTkzmA-3UMuvnzSdu18S0N5ZYng5SV05X13JQLe3w3KS3Yx_F8APj8fEUblNlc7TNH-oXJnvb5qTJUBROY5sxZLbwF-xMFsD9j1xZbEBYfD5lg5VFEJ_Hzn3gzREpkYzhcX1J6LgMuvm-FkcVCCuNu9yqbwUrfkFxgG53s2U"/>
+<div class="absolute top-4 right-4 px-3 py-1 bg-white/90 backdrop-blur text-blue-900 rounded-full font-label-caps text-[10px] uppercase">Beverage</div>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<h3 class="font-h3 text-h3 text-on-surface mb-2">快閃咖啡館 Pop-up Coffee</h3>
+<div class="flex items-center gap-2 text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span>
+<span class="text-sm">10:00 - 17:00 (週二至週四)</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-2">位於設計大樓中庭的手沖精品咖啡，精選莊園豆，為午後的創作時光提供靈感泉源。</p>
+<div class="mt-auto">
+<a class="w-full flex items-center justify-center gap-2 bg-white border border-primary text-primary font-button text-button py-4 rounded-xl hover:bg-amber-50 transition-all active:scale-95" href="8.html">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+                            在地圖查看 (Location on Map)
+                        </a>
+</div>
+</div>
+</div>
+<!-- Spot 3 -->
+<div class="glass-card rounded-3xl overflow-hidden border border-white/40 shadow-sm flex flex-col group hover:shadow-lg transition-all duration-300">
+<div class="relative h-60 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Traditional steaming bowl of Ramen with rich broth, soft-boiled egg, and green onions, cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3B8njo7JZ_TsKMZMQnxzVQLd0J5xYvDxitr4R0NkX2jYPt0eSgdhukVYRGrzw8GU0bsjf8RuYtxbIORx1TlRSzOe7rfluyie-N4wprkosZtUHqFveoULOKorGMLgO8nwCVam3JKlH382TDt3Bf5B0nkgf4hiEBxTDtuhw-ynS-Z5UgViHEDfn3iwAxiHqWV-9SARlLpXi4aSam0HCVRpIcb4QjkN7sG1eDlpBms2nOuHeePwVWabCnANlEizGfprBX2NBosu2FP4"/>
+<div class="absolute top-4 right-4 px-3 py-1 bg-white/90 backdrop-blur text-blue-900 rounded-full font-label-caps text-[10px] uppercase">Snack</div>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<h3 class="font-h3 text-h3 text-on-surface mb-2">美食街 - 日式屋台</h3>
+<div class="flex items-center gap-2 text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span>
+<span class="text-sm">11:00 - 19:30 (每日)</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-2">濃郁的大骨高湯配上彈牙細麵，位於美食街轉角，是校園內最道地的東洋風味體驗。</p>
+<div class="mt-auto">
+<a class="w-full flex items-center justify-center gap-2 bg-white border border-primary text-primary font-button text-button py-4 rounded-xl hover:bg-amber-50 transition-all active:scale-95" href="8.html">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+                            在地圖查看 (Location on Map)
+                        </a>
+</div>
+</div>
+</div>
+<!-- Spot 4 -->
+<div class="glass-card rounded-3xl overflow-hidden border border-white/40 shadow-sm flex flex-col group hover:shadow-lg transition-all duration-300">
+<div class="relative h-60 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Stacks of colorful French macarons and chocolate lava cake on a minimalist white plate, gourmet dessert aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfDz-lFuuy2BLhkQnU2W3yvALbcHT5fMjyel5DZTINHiHdnRA4twp1NfhGa84nP3w1hVnSvCBj0FtoVGpyozh6wmhgchc2vdZw52zm9rgTEg7SIxxeX_CjtjNoCJ8RtXue9j2H9UN3w6cmmKZRTJ_amoaJ0e4Rb9dqCWj24NWTT7U1a3KPWhsI5zSauVJGY_t9CIBVzUhJzxsUxM-s7meGG3YcsQynJR7_GFIHWyMMNsJKK6pIkS1EuhgqqhoMf7e_DbF4IGWpKy8"/>
+<div class="absolute top-4 right-4 px-3 py-1 bg-white/90 backdrop-blur text-blue-900 rounded-full font-label-caps text-[10px] uppercase">Dessert</div>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<h3 class="font-h3 text-h3 text-on-surface mb-2">甜點屋 - 雲端午茶</h3>
+<div class="flex items-center gap-2 text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span>
+<span class="text-sm">13:00 - 18:00 (週一至週五)</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-2">精緻的手工甜點與英式司康，搭配特選花草茶，是期中考後放鬆身心的最佳去處。</p>
+<div class="mt-auto">
+<a class="w-full flex items-center justify-center gap-2 bg-white border border-primary text-primary font-button text-button py-4 rounded-xl hover:bg-amber-50 transition-all active:scale-95" href="8.html">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+                            在地圖查看 (Location on Map)
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Campus Map Section -->
+<section class="mb-section-gap">
+<h2 class="font-h2 text-h2 text-blue-900 mb-8 text-center">校園定位導航</h2>
+<div class="rounded-3xl overflow-hidden shadow-lg border border-white/40 h-[400px] md:h-[500px]">
+<iframe allowfullscreen="" height="400" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3642.9356260784557!2d120.71218297534577!3d24.068571378454646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346924aa5ff8ce27%3A0x7c8496caccaa905!2z5pyd6Zm956eR5oqA5aSn5a24!5e0!3m2!1szh-TW!2stw!4v1776840583644!5m2!1szh-TW!2stw" style="border:0;" width="100%"></iframe>
+</div>
+</section><section class="mt-section-gap mb-20">
+<h2 class="font-h2 text-h2 text-blue-900 mb-12 text-center">美食巡禮建議路線</h2>
+<div class="relative flex flex-col md:flex-row justify-between items-start gap-8 px-8">
+<!-- Progress line -->
+<div class="hidden md:block absolute top-10 left-0 right-0 h-1 bg-secondary-container/30 -z-10"></div>
+<div class="flex flex-col items-center text-center max-w-[200px]">
+<div class="w-20 h-20 rounded-full bg-white border-4 border-primary-container flex items-center justify-center mb-4 shadow-md">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="sunny">sunny</span>
+</div>
+<h4 class="font-bold text-on-surface mb-2">晨間喚醒</h4>
+<p class="text-sm text-on-surface-variant">一教輕食區<br/>現烤總匯三明治</p>
+</div>
+<div class="flex flex-col items-center text-center max-w-[200px]">
+<div class="w-20 h-20 rounded-full bg-primary text-white flex items-center justify-center mb-4 shadow-lg scale-110">
+<span class="material-symbols-outlined text-3xl" data-icon="lunch_dining">lunch_dining</span>
+</div>
+<h4 class="font-bold text-on-surface mb-2">飽足午餐</h4>
+<p class="text-sm text-on-surface-variant">美食大廣場<br/>熱門排骨飯</p>
+</div>
+<div class="flex flex-col items-center text-center max-w-[200px]">
+<div class="w-20 h-20 rounded-full bg-white border-4 border-secondary-container flex items-center justify-center mb-4 shadow-md">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="coffee">coffee</span>
+</div>
+<h4 class="font-bold text-on-surface mb-2">午後悠閒</h4>
+<p class="text-sm text-on-surface-variant">紅磚藝廊旁<br/>精品手沖咖啡</p>
+</div>
+<div class="flex flex-col items-center text-center max-w-[200px]">
+<div class="w-20 h-20 rounded-full bg-white border-4 border-secondary-container flex items-center justify-center mb-4 shadow-md">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="dinner_dining">dinner_dining</span>
+</div>
+<h4 class="font-bold text-on-surface mb-2">活力晚餐</h4>
+<p class="text-sm text-on-surface-variant">宿舍區宵夜街<br/>創意滷味拼盤</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-inverse-surface text-white pt-12 pb-32 px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between gap-8">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img alt="University logo" data-alt="University crest with professional academic blue and gold colors on a crisp white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1iYsOnw8CkOF-Fs9dolVZ8zfDJpsJYRLNdXDTjstxTZ4FyW2hcm0KTdd8T2DG2aKg_E06q89GWPy8fN-L__wo-F45ruQVvks3jjByraZ-dHxfmoca8Cn-rF7BqA9eDFS5W2xS9IE9pYjuLwj1tZxuszu55-fjs5jCxSUIT_5FT_eFX5cxLmjtCK_6OP8UlPjUa-N6SX5G8ibhKt1N-rKMrJah0Y8pytZwGZYMnNgNuq90OjUClrIHtnoUexUKNt8OebsvoaG1ObM"/>
+</div>
+<span class="text-xl font-black font-h2 uppercase tracking-wider text-primary-container">CYUT Explorer</span>
+</div>
+<p class="text-sm opacity-80 max-w-xs">朝陽科技大學校園美食導覽，帶您發現隱藏在校園角落的極致美味。</p>
+</div>
+<div class="flex flex-col gap-6">
+<h5 class="font-bold text-primary-container uppercase tracking-widest text-sm">聯絡資訊 Contact Info</h5>
+<div class="flex flex-col gap-3">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container text-xl" data-icon="location_on">location_on</span>
+<p class="text-sm">413310 台中市霧峰區吉峰東路168號</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-xl" data-icon="call">call</span>
+<p class="text-sm">+886-4-23323000</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-xl" data-icon="mail">mail</span>
+<p class="text-sm">culinary-tour@cyut.edu.tw</p>
+</div>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto mt-12 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] opacity-60 uppercase tracking-widest">
+<p>© 2024 Chaoyang University of Technology. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="hover:text-primary-container transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary-container transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-safe h-20 bg-white/80 backdrop-blur-xl border-t border-white/20 shadow-[0_-4px_20px_rgba(26,50,99,0.05)]">
+<a class="flex flex-col items-center justify-center text-blue-900/50 hover:text-amber-600 transition-transform scale-95 active:scale-90" href="index.html">
+<span class="material-symbols-outlined" data-icon="smart_toy">smart_toy</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1">導覽</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-900/50 hover:text-amber-600 transition-transform scale-95 active:scale-90" href="8.html">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1">探索</span>
+</a>
+<a class="flex flex-col items-center justify-center text-amber-500 bg-amber-50/50 rounded-xl px-3 py-1 transition-transform scale-95 active:scale-90" href="3.html">
+<span class="material-symbols-outlined" data-icon="restaurant" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1">美食</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-900/50 hover:text-amber-600 transition-transform scale-95 active:scale-90" href="2.html">
+<span class="material-symbols-outlined" data-icon="hotel">hotel</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1">宿舍</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-900/50 hover:text-amber-600 transition-transform scale-95 active:scale-90" href="6.html">
+<span class="material-symbols-outlined" data-icon="photo_library">photo_library</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1">相簿</span>
+</a>
+</nav>
+</body></html>

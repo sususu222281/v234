@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<script src="scripts.js" defer></script>
+</head>
+</head>
+<body class="font-body-md text-on-background bg-background min-h-screen">
+<!-- TopAppBar -->
+<header class="flex items-center justify-between px-6 h-16 w-full fixed top-0 z-50 bg-white/70 dark:bg-slate-900/70 backdrop-blur-md border-b border-blue-900/10 dark:border-white/10 shadow-sm">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="University crest logo with elegant typography and academic symbols on a clean white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwW6hYceHCqWhqzDdOHokjGzMKBA0cDhACQnKLLWOx9P4mRV60Wb8TQSfpI3_jMglHW50F1cEnLrVS0p7fXBQeDnxbAosEBzSeC5sanm2RWIGyRQsvjudsEVjjVhpvlIzl9pYBB-NZlr2AWfsvs349CoiT03jjutgpmUrT3hKEODkTeH60aCW2NdM25Cp0gmjcAkshx1qhj19EBhZ_6pIUVc8ngrK66e9aITm_u_MWWob8KAp21P7zO8lvcrcwX4Pwc0jE5Wg_czM"/>
+</div>
+<h1 class="text-lg font-black text-blue-900 dark:text-amber-400 font-['Epilogue'] uppercase tracking-wider font-semibold">CYUT Explorer</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-amber-50 dark:hover:bg-amber-900/20 transition-all duration-300 ease-in-out">
+<span class="material-symbols-outlined text-blue-900 dark:text-amber-400" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="pt-16 pb-24 relative min-h-screen">
+<!-- Map Search Overlay -->
+<div class="absolute top-20 left-1/2 -translate-x-1/2 z-40 w-[90%] max-w-md">
+<div class="bg-white/90 backdrop-blur-xl border border-outline-variant shadow-lg rounded-2xl p-2 flex items-center gap-2 focus-within:ring-2 focus-within:ring-primary transition-all hover:border-primary/50">
+<span class="material-symbols-outlined ml-3 text-outline" data-icon="search">search</span>
+<input class="w-full bg-transparent border-none focus:ring-0 font-body-md text-on-surface-variant" placeholder="搜尋建築物或系所..." type="text"/>
+<button class="bg-primary-container text-on-primary-container px-4 py-2 rounded-xl font-button text-sm">搜尋</button>
+</div>
+</div>
+<!-- Interactive Map Container -->
+<div class="w-full h-[calc(100vh-144px)] bg-surface-container-low overflow-hidden relative">
+<!-- Simulated Map Image -->
+<iframe allowfullscreen="" class="w-full h-full border-0" height="600" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3642.9356260784557!2d120.71218297534577!3d24.068571378454646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346924aa5ff8ce27%3A0x7c8496caccaa905!2z5pyd6Zm956eR5oqA5aSn5a24!5e0!3m2!1szh-TW!2stw!4v1776840583644!5m2!1szh-TW!2stw" style="border:0;" width="100%"></iframe>
+<!-- Map Pins / Hotspots -->
+<!-- Administration Building -->
+<div class="absolute top-[35%] left-[45%] -translate-x-1/2 -translate-y-1/2 cursor-pointer group">
+<div class="relative">
+<span class="material-symbols-outlined text-primary text-4xl drop-shadow-md" data-icon="location_on" data-weight="fill">location_on</span>
+<div class="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-3 py-1 bg-inverse-surface text-inverse-on-surface text-xs rounded-full whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">行政大樓</div>
+</div>
+</div>
+<!-- Library -->
+<div class="absolute top-[50%] left-[60%] -translate-x-1/2 -translate-y-1/2 cursor-pointer group">
+<div class="relative">
+<span class="material-symbols-outlined text-tertiary text-4xl drop-shadow-md" data-icon="location_on" data-weight="fill">location_on</span>
+<div class="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-3 py-1 bg-inverse-surface text-inverse-on-surface text-xs rounded-full whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">波錠紀念圖書館</div>
+</div>
+</div>
+<!-- Design Building -->
+<div class="absolute top-[25%] left-[20%] -translate-x-1/2 -translate-y-1/2 cursor-pointer group">
+<div class="relative">
+<span class="material-symbols-outlined text-secondary text-4xl drop-shadow-md" data-icon="location_on" data-weight="fill">location_on</span>
+<div class="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-3 py-1 bg-inverse-surface text-inverse-on-surface text-xs rounded-full whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">設計大樓</div>
+</div>
+</div>
+<!-- Dormitories -->
+<div class="absolute top-[70%] left-[30%] -translate-x-1/2 -translate-y-1/2 cursor-pointer group">
+<div class="relative">
+<span class="material-symbols-outlined text-error text-4xl drop-shadow-md" data-icon="location_on" data-weight="fill">location_on</span>
+<div class="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-3 py-1 bg-inverse-surface text-inverse-on-surface text-xs rounded-full whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">學生宿舍</div>
+</div>
+</div>
+</div>
+<!-- Floating Bottom Sheet (Simulated Active State for Library) -->
+<div class="fixed bottom-24 left-1/2 -translate-x-1/2 w-[92%] max-w-2xl bg-white/95 backdrop-blur-2xl rounded-3xl shadow-2xl border border-white/20 p-6 z-40 transform transition-transform duration-500" id="building-popup">
+<div class="flex items-start gap-6">
+<div class="w-24 h-24 md:w-32 md:h-32 rounded-2xl overflow-hidden shrink-0 shadow-inner">
+<img class="w-full h-full object-cover" data-alt="Interior view of a modern library with wooden bookshelves, large windows, and students studying in a quiet academic atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHxugHvXpQjALO803UzfSSgDVVaMN_-TcQLzdscckKAs5iWzujv7jbIeyg-bGaIqL1hUTfMQL8fCx2_kxF-qEYFsuay7oVG8TTbb4oIpHVwi7CF4a3wabjE8SS9FMFXScO_iHna1Mu7VMsnuDR0_aANlbbWT5gULWiBhLzxq9I_V3pMB4-snmaF1kWUeALRxh6MmYQsC_mOKkKlPlEceB8_pvDFf_cklgSLnIkht_x65u8M0WE4W7GnmrRkNy8x1cv3ClSQCcdiUU"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<div>
+<span class="text-label-caps font-label-caps text-tertiary uppercase mb-1 block">Building #L</span>
+<h2 class="text-h3 font-h3 text-on-surface">波錠紀念圖書館</h2>
+</div>
+<button class="p-2 rounded-full bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary shadow-sm" onclick="document.getElementById('building-popup').style.display='none'"><span class="material-symbols-outlined font-bold" data-icon="close">close</span></button>
+</div>
+<div class="mt-4 flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-full border border-tertiary/30 text-tertiary text-xs font-semibold cursor-pointer hover:bg-tertiary/10 transition-colors active:scale-95">自習中心</span>
+<span class="px-3 py-1 rounded-full border border-tertiary/30 text-tertiary text-xs font-semibold cursor-pointer hover:bg-tertiary/10 transition-colors active:scale-95">視聽室</span>
+<span class="px-3 py-1 rounded-full border border-tertiary/30 text-tertiary text-xs font-semibold cursor-pointer hover:bg-tertiary/10 transition-colors active:scale-95">稀有館藏區</span>
+</div>
+<p class="mt-4 text-on-surface-variant font-body-md text-sm leading-relaxed">
+                        本校地標性建築，館內擁有超過 50 萬冊藏書，提供多元學習空間與全天候自習區。
+                    </p>
+<div class="mt-6 flex gap-3">
+<a class="flex-1 bg-primary-container text-on-primary-container py-3 rounded-xl font-button shadow-sm hover:brightness-95 transition-all text-center flex items-center justify-center" href="https://www.google.com/maps/dir/?api=1&amp;destination=朝陽科技大學" target="_blank">路徑導航</a>
+<button class="px-4 border border-outline py-3 rounded-xl hover:bg-surface-container transition-all">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="share">share</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Campus Feature Highlights (Asymmetric Layout) -->
+<section class="px-gutter mt-section-gap mb-12">
+<h3 class="font-h3 text-h3 text-on-surface mb-8">校園亮點巡禮</h3>
+<div class="grid grid-cols-4 md:grid-cols-12 gap-6">
+<!-- Large Card -->
+<div class="col-span-4 md:col-span-8 bg-white/60 backdrop-blur-md rounded-[32px] overflow-hidden group border border-white/40 shadow-sm">
+<div class="aspect-video overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern university campus architecture featuring glass facades and green courtyard during late afternoon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKofbrBBcESdiZ97sCNnKUe-c6I-AiS3lV--sdztXXwSPl307o-9tYB6b2afV7c3OYPfjswZAaZnKrQPtVbG5KcK6Bi4yajvr7ZqyQM3m_hdeb0SvNm3S1lGmT4NWFMD8sYeMaR4Koau32DbIV_UPreGL65mYbPojRj5_11ffhPWmFpnk6gR7z_TXx7Tvi3cJVm-TrdCtRHv-rYsn2salf4pHfAOtHyPXKlh-1_6R6K6p88ShjFdABD7QmN1qANdhiRWUgyEceoYs"/>
+</div>
+<div class="p-8">
+<h4 class="text-h3 font-h3 mb-2">設計大樓藝術走廊</h4>
+<p class="text-on-surface-variant mb-4">定期展出數位媒體與工業設計系學生獲獎作品，感受校園無限創意。</p>
+<button class="text-primary font-button flex items-center gap-2 group-hover:translate-x-2 transition-transform">
+                            查看展覽詳情 <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Small Cards Stacked -->
+<div class="col-span-4 md:col-span-4 flex flex-col gap-6">
+<div class="bg-secondary-container rounded-[32px] p-8 flex-1 border border-white/20">
+<span class="material-symbols-outlined text-on-secondary-container text-4xl mb-4" data-icon="restaurant">restaurant</span>
+<h4 class="text-h3 font-h3 text-on-secondary-container mb-2">學餐攻略</h4>
+<p class="text-on-secondary-container/80 text-sm">精選校內外人氣餐點，從健康輕食到澎湃套餐應有盡有。</p>
+</div>
+<div class="bg-tertiary-container rounded-[32px] p-8 flex-1 border border-white/20">
+<span class="material-symbols-outlined text-on-tertiary-container text-4xl mb-4" data-icon="hotel">hotel</span>
+<h4 class="text-h3 font-h3 text-on-tertiary-container mb-2">宿舍指南</h4>
+<p class="text-on-tertiary-container/80 text-sm">提供第一宿舍至第四宿舍的各項設施查詢與入住資訊。</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer Section -->
+<footer class="bg-inverse-surface text-inverse-on-surface px-gutter py-12 mb-20">
+<div class="max-w-4xl mx-auto flex flex-col items-center text-center">
+<div class="flex items-center gap-2 mb-6">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="University crest logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwW6hYceHCqWhqzDdOHokjGzMKBA0cDhACQnKLLWOx9P4mRV60Wb8TQSfpI3_jMglHW50F1cEnLrVS0p7fXBQeDnxbAosEBzSeC5sanm2RWIGyRQsvjudsEVjjVhpvlIzl9pYBB-NZlr2AWfsvs349CoiT03jjutgpmUrT3hKEODkTeH60aCW2NdM25Cp0gmjcAkshx1qhj19EBhZ_6pIUVc8ngrK66e9aITm_u_MWWob8KAp21P7zO8lvcrcwX4Pwc0jE5Wg_czM"/>
+</div>
+<h2 class="text-xl font-h1 text-primary-container font-black uppercase tracking-widest">CYUT</h2>
+</div>
+<div class="space-y-4">
+<p class="flex items-center justify-center gap-2 text-sm md:text-base">
+<span class="material-symbols-outlined text-amber-400" data-icon="location_on">location_on</span>
+413310 台中市霧峰區吉峰東路168號
+</p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8 text-sm">
+<p class="flex items-center gap-2">
+<span class="material-symbols-outlined text-amber-400" data-icon="call">call</span>
++886-4-23323000
+</p>
+<p class="flex items-center gap-2">
+<span class="material-symbols-outlined text-amber-400" data-icon="mail">mail</span>
+culinary-tour@cyut.edu.tw
+</p>
+</div>
+</div>
+<div class="mt-10 pt-6 border-t border-white/10 w-full">
+<p class="text-[10px] uppercase tracking-[0.2em] opacity-60">© 2024 Chaoyang University of Technology. All Rights Reserved.</p>
+</div>
+</div>
+</footer>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-safe h-20 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl border-t border-white/20 dark:border-slate-800 shadow-[0_-4px_20px_rgba(26,50,99,0.05)] rounded-t-2xl">
+<!-- Guide (導覽) -->
+<a class="flex flex-col items-center justify-center text-blue-900/50 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-300 scale-95 active:scale-90 transition-transform" href="index.html">
+<span class="material-symbols-outlined" data-icon="smart_toy">smart_toy</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1">導覽</span>
+</a>
+<!-- Explore (探索 - Active) -->
+<a class="flex flex-col items-center justify-center text-amber-500 dark:text-amber-400 bg-amber-50/50 dark:bg-amber-900/20 rounded-xl px-3 py-1 scale-95 active:scale-90 transition-transform" href="8.html">
+<span class="material-symbols-outlined" data-icon="map" data-weight="fill">map</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1">探索</span>
+</a>
+<!-- Dining (美食) -->
+<a class="flex flex-col items-center justify-center text-blue-900/50 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-300 scale-95 active:scale-90 transition-transform" href="3.html">
+<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1">美食</span>
+</a>
+<!-- Dorm (宿舍) -->
+<a class="flex flex-col items-center justify-center text-blue-900/50 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-300 scale-95 active:scale-90 transition-transform" href="2.html">
+<span class="material-symbols-outlined" data-icon="hotel">hotel</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1">宿舍</span>
+</a>
+<!-- Gallery (相簿) -->
+<a class="flex flex-col items-center justify-center text-blue-900/50 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-300 scale-95 active:scale-90 transition-transform" href="6.html">
+<span class="material-symbols-outlined" data-icon="photo_library">photo_library</span>
+<span class="font-['Epilogue'] text-[10px] font-bold uppercase mt-1">相簿</span>
+</a>
+</nav>
+<!-- FAB Contextual (Only for Map View) -->
+<button class="fixed bottom-28 right-6 w-14 h-14 bg-primary text-on-primary rounded-full shadow-2xl flex items-center justify-center z-40 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="my_location">my_location</span>
+</button>
+</body></html>

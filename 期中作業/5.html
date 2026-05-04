@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-TW"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CYUT Guide - 互動式 AI 助手</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<script src="scripts.js" defer></script>
+</head>
+</head>
+<body class="font-body-md antialiased pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-[0_8px_30px_rgb(26,50,99,0.05)]">
+<div class="flex justify-between items-center w-full px-6 h-16 max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-blue-50 dark:hover:bg-blue-900/30 transition-colors rounded-full">
+<span class="material-symbols-outlined text-blue-900 dark:text-amber-400">menu</span>
+</button>
+<h1 class="text-xl font-black text-blue-900 dark:text-white uppercase tracking-wider font-['Epilogue']">CYUT Guide</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container">
+<img alt="User avatar" data-alt="Close-up portrait of a friendly university student smiling, soft studio lighting, clean professional background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0s6Prn3Z4p0_-Okt7qrImkz9kDotQClD4jX3pN7m8pD4urFEeCfPCoksICBebrZfWHa0O-b9_9V35tPZWKPkxe4S-g9VbrA_3bqFmjoYMw1GPYa2Yi40rZnfQeFzua7ukodo2RM_54t18KOmVHOyw45NGV-7gx9wIsgX_n-Cm2FSfQYp3mFScDY2N-PpiaAAeqOfX4UTx5c0AcBXsNXn9PmAdh7OmjBev7HnQxh9OtYE1n2JPtejHyUbY17VrxYaEzad0uuRNQYA"/>
+</div>
+</div>
+</div>
+</header>
+<main class="mt-24 px-4 md:px-margin-desktop max-w-4xl mx-auto space-y-base">
+<!-- Mascot Section -->
+<section class="flex flex-col items-center text-center mb-section-gap">
+<div class="relative w-32 h-32 mb-6">
+<div class="absolute inset-0 bg-primary-container rounded-full animate-pulse opacity-20"></div>
+<div class="relative w-full h-full bg-white rounded-full flex items-center justify-center shadow-lg border-4 border-primary-container overflow-hidden">
+<span class="material-symbols-outlined text-6xl text-primary" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+</div>
+</div>
+<h2 class="font-h2 text-h2 text-on-surface mb-2">你好，我是 CYUT 導覽員！</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">你的專屬 AI 校園助手。今天想了解朝陽的什麼資訊呢？</p>
+</section>
+<!-- Chat Canvas -->
+<section class="space-y-6 min-h-[400px]">
+<!-- Bot Message -->
+<div class="flex items-end gap-3 max-w-[85%]">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-sm text-on-primary-container" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+</div>
+<div class="glass p-4 rounded-2xl rounded-bl-none shadow-sm border border-white/40">
+<p class="font-body-md text-on-surface">歡迎回來！正在找設計大樓附近的餐廳，還是需要前往宿舍區的路線指引？</p>
+<span class="text-[10px] text-on-surface-variant font-label-caps block mt-2">上午 10:42</span>
+</div>
+</div>
+<!-- User Message -->
+<div class="flex items-end gap-3 max-w-[85%] ml-auto flex-row-reverse">
+<div class="w-8 h-8 rounded-full bg-on-surface flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-sm text-white">person</span>
+</div>
+<div class="bg-primary-container/20 p-4 rounded-2xl rounded-br-none shadow-sm border border-primary-container/20">
+<p class="font-body-md text-on-surface">我肚子餓了。校園圖書館附近有什麼推薦的午餐嗎？</p>
+<span class="text-[10px] text-on-surface-variant font-label-caps block mt-2 text-right">上午 10:43</span>
+</div>
+</div>
+<!-- Bot Message with Card Integration -->
+<div class="flex items-end gap-3 max-w-[85%]">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-sm text-on-primary-container" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+</div>
+<div class="glass p-4 rounded-2xl rounded-bl-none shadow-sm border border-white/40 w-full">
+<p class="font-body-md text-on-surface mb-4">沒問題！步行 5 分鐘處有一間很受歡迎的拉麵店。這是我的推薦：</p>
+<div class="bg-white rounded-xl overflow-hidden shadow-md border border-slate-100">
+<div class="h-32 bg-slate-200">
+<img class="w-full h-full object-cover" data-alt="Steaming bowl of authentic tonkotsu ramen with soft boiled egg and nori, shallow depth of field, warm restaurant lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCc2wTcKllVMkXeOWHfDjMfYe_Py7pA3RJd2AbctC47EpHiO3XACmyhsglhe74lU7kIa0njdJhnVebgm0RaKE1f_hJdvYIltbCjyJbQMkgSKjoYQMb7stiugncGiB4MJmiOWGIpFndd6K7s136QB4AsMj7r1M1L9bkN7hSKcs3AKlHhrv4BCNlxMGMH4KoQNpi_UomYnolik_y6b7CetGsPlY6Ztq3CGb47x0plnfa1CZR2Oeq9_ys66oV0tqBz1N-Vm8UlHyVLT8"/>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-h3 text-lg text-on-surface">櫻花拉麵屋</h4>
+<p class="font-label-caps text-on-surface-variant">日式料理 • 距離 400 公尺</p>
+</div>
+<span class="bg-primary-container text-on-primary-container text-[10px] px-2 py-1 rounded-full font-bold">熱門首選</span>
+</div>
+</div>
+</div>
+<span class="text-[10px] text-on-surface-variant font-label-caps block mt-3">上午 10:43</span>
+</div>
+</div>
+</section>
+<!-- Quick Replies Area -->
+<section class="pt-8 pb-4 overflow-x-auto whitespace-nowrap scrollbar-hide flex gap-3">
+<button class="bg-white border border-on-tertiary-fixed-variant/20 px-4 py-2 rounded-full font-button text-sm text-on-surface hover:bg-primary-container transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">bed</span>
+            宿舍在哪裡？
+        </button>
+<button class="bg-white border border-on-tertiary-fixed-variant/20 px-4 py-2 rounded-full font-button text-sm text-on-surface hover:bg-primary-container transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">restaurant</span>
+            午餐推薦
+        </button>
+<button class="bg-white border border-on-tertiary-fixed-variant/20 px-4 py-2 rounded-full font-button text-sm text-on-surface hover:bg-primary-container transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">navigation</span>
+            地圖導航
+        </button>
+<button class="bg-white border border-on-tertiary-fixed-variant/20 px-4 py-2 rounded-full font-button text-sm text-on-surface hover:bg-primary-container transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">event</span>
+            今日活動
+        </button>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-inverse-surface text-white py-12 px-6 mb-32">
+<div class="max-w-4xl mx-auto space-y-6">
+<div class="flex items-center gap-3">
+<h3 class="text-xl font-bold font-['Epilogue'] tracking-wider text-primary-container">CYUT GUIDE</h3>
+</div>
+<div class="grid grid-cols-1 gap-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container">location_on</span>
+<p class="font-body-md opacity-90">413310 台中市霧峰區吉峰東路168號</p>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container">call</span>
+<p class="font-body-md opacity-90">+886-4-23323000</p>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container">mail</span>
+<p class="font-body-md opacity-90">culinary-tour@cyut.edu.tw</p>
+</div>
+</div>
+<div class="pt-6 border-t border-white/10 text-center">
+<p class="text-[12px] font-label-caps text-white/50 uppercase tracking-widest">© 2024 朝陽科技大學 校園導覽助手</p>
+</div>
+</div>
+</footer>
+<!-- Chat Input Box -->
+<div class="fixed bottom-20 left-0 right-0 px-4 md:px-margin-desktop z-40 max-w-4xl mx-auto">
+<div class="glass border border-white/50 shadow-2xl rounded-2xl flex items-center p-2 gap-2">
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">add_circle</span>
+</button>
+<input class="flex-1 bg-transparent border-none focus:ring-0 font-body-md text-on-surface py-3" placeholder="請在此輸入您的問題..." type="text"/>
+<button class="bg-primary text-white w-10 h-10 rounded-xl flex items-center justify-center hover:scale-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe bg-white/90 dark:bg-slate-950/90 backdrop-blur-xl border-t border-blue-900/5 shadow-[0_-4px_20px_rgba(26,50,99,0.08)]">
+<a class="flex flex-col items-center justify-center text-blue-900 dark:text-amber-400 bg-amber-100/50 dark:bg-amber-400/10 rounded-xl px-4 py-1 active:scale-90 duration-200 transition-all" href="index.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+<span class="font-['Epilogue'] text-[11px] font-medium uppercase tracking-widest mt-1">導覽</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-900 dark:hover:text-amber-200 transition-all" href="8.html">
+<span class="material-symbols-outlined">explore</span>
+<span class="font-['Epilogue'] text-[11px] font-medium uppercase tracking-widest mt-1">探索</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-900 dark:hover:text-amber-200 transition-all" href="3.html">
+<span class="material-symbols-outlined">restaurant</span>
+<span class="font-['Epilogue'] text-[11px] font-medium uppercase tracking-widest mt-1">美食</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-900 dark:hover:text-amber-200 transition-all" href="2.html">
+<span class="material-symbols-outlined">bed</span>
+<span class="font-['Epilogue'] text-[11px] font-medium uppercase tracking-widest mt-1">宿舍</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-900 dark:hover:text-amber-200 transition-all" href="6.html">
+<span class="material-symbols-outlined">photo_library</span>
+<span class="font-['Epilogue'] text-[11px] font-medium uppercase tracking-widest mt-1">相簿</span>
+</a>
+</nav>
+</body></html>
